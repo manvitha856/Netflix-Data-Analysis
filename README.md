@@ -79,6 +79,20 @@ GitHub: https://github.com/manvitha856
 
 
 
+## Key Findings and Insights
 
+The Netflix dataset was explored using Python, Pandas, Matplotlib, and Seaborn.
+
+The analysis focused on:
+
+1. **Content Type Analysis:** Compared the distribution of Movies and TV Shows available on Netflix.
+2. **Year-wise Analysis:** Explored content trends based on release years and content addition dates.
+3. **Country-wise Analysis:** Examined the distribution of Netflix titles across different countries.
+4. **Genre Analysis:** Identified commonly listed genres and categories.
+5. **Rating Analysis:** Explored the distribution of content across different audience ratings.
+
+## Conclusion
+
+This project provided practical experience in data cleaning, exploratory data analysis, and data visualization using Python. It helped identify patterns in Netflix's content library and communicate findings through visualizations.
 
 
